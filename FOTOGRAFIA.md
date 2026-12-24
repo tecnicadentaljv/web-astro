@@ -1,9 +1,6 @@
-# Guía de fotografía
+# Fotografía de producto
 
-Seis fotos. Con móvil es suficiente para lanzar. Cuando haya sesión
-profesional se sustituyen sin tocar una línea de layout: basta con dejar
-el archivo en `public/fotos/` con el mismo nombre y rellenar `src` en
-`src/data/photos.ts`.
+Priorizar una corona o puente, una arcada sobre implantes y una carilla. La web también funciona sin imágenes.
 
 ## Condiciones comunes
 
@@ -45,14 +42,9 @@ espectacular si sale.
 En la 5 (manos) cuidado con el fondo: que detrás no haya cajas, cables ni
 papeles. Un paño oscuro detrás y listo.
 
-## Dónde van
+## Incorporar una pieza
 
-- 1, 2, 3, 4: cada una en su especialidad.
-- 5: en "Quiénes somos" y en la parte artesanal de tecnología.
-- 6: en férulas.
-
-## Después
-
-Dejar los archivos en `public/fotos/` y rellenar el campo `src` en
-`src/data/photos.ts`. Las medidas ya están reservadas, así que la web no
-se va a mover al sustituirlas.
+1. Validar derechos y contenido con el laboratorio. Quitar metadatos, identificadores, etiquetas y reflejos. Guardar originales y borradores fuera de la web.
+2. Exportar una copia WebP o AVIF a tamaño de presentación, sin ampliar. Colocar únicamente la versión autorizada en public/fotos/.
+3. Añadir a piezas en src/data/piezas.ts el servicio, nombre de archivo sin ruta, ancho y alto reales en píxeles, texto alternativo y pie aprobado. Usar solo datos comprobados. Las fotografías del equipo o del proceso no son piezas.
+4. Ejecutar npm run build, npm test y npm run preview. Revisar en móvil y escritorio. Las tres primeras imágenes aparecen en portada y todas en su especialidad. Retirar también el archivo público si se revoca la autorización.

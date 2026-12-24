@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import Layout from '@components/layout/Layout';
+import Envio from '@pages/Envio';
 import Home from '@pages/Home';
 import QuienesSomos from '@pages/QuienesSomos';
 import QueHacemos from '@pages/QueHacemos';
@@ -18,14 +19,20 @@ import NoEncontrada from '@pages/NoEncontrada';
 function ScrollArriba() {
   const { pathname, hash } = useLocation();
 
+  const anterior = useRef(pathname);
   useEffect(() => {
+    const cambio = anterior.current !== pathname;
+    anterior.current = pathname;
     if (hash) {
-      const destino = document.querySelector(hash);
+      const destino = document.getElementById(hash.slice(1));
       if (destino) {
+        if (!destino.hasAttribute('tabindex')) destino.tabIndex = -1;
+        destino.focus({ preventScroll: true });
         destino.scrollIntoView({ behavior: 'auto', block: 'start' });
         return;
       }
     }
+    if (cambio) document.getElementById('contenido')?.focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [pathname, hash]);
 
@@ -42,6 +49,7 @@ export default function App() {
           <Route path="/quienes-somos" element={<QuienesSomos />} />
           <Route path="/que-hacemos" element={<QueHacemos />} />
           <Route path="/tecnologia" element={<Tecnologia />} />
+          <Route path="/como-enviar-un-caso" element={<Envio />} />
           <Route path="/contacto" element={<Contacto />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/aviso-legal" element={<Legal tipo="aviso" />} />

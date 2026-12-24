@@ -24,21 +24,19 @@ const dist = join(raiz, 'dist');
 
 // En Windows, import() dinámico exige una URL file://, no una ruta absoluta.
 const { render, seoRutas, faq } = await import(
-  pathToFileURL(join(dist, 'server', 'entry-server.js')).href,
+  pathToFileURL(join(dist, 'server', 'entry-server.js')).href
 );
 
 const SITIO = 'https://www.tecnicadentaljv.com';
 const NOMBRE = 'Técnica Dental JV';
 
 /** Rutas que muestran el bloque de FAQ y por tanto llevan FAQPage. */
-const CON_FAQ = new Set(['/', '/contacto']);
+const CON_FAQ = new Set(['/']);
 
 const plantilla = readFileSync(join(dist, 'index.html'), 'utf8');
 
 /** Extrae el @graph de la plantilla para poder filtrarlo por ruta. */
-const bloqueLd = plantilla.match(
-  /<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
-);
+const bloqueLd = plantilla.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
 const grafoCompleto = JSON.parse(bloqueLd[1])['@graph'];
 
 /**
@@ -81,9 +79,7 @@ function datosEstructurados(ruta, seo) {
  * canonical y og:url en vez de inventar una.
  */
 function sustituirMeta(html, ruta, seo) {
-  const tituloCompleto = seo.titulo.includes(NOMBRE)
-    ? seo.titulo
-    : `${seo.titulo} | ${NOMBRE}`;
+  const tituloCompleto = seo.titulo.includes(NOMBRE) ? seo.titulo : `${seo.titulo} | ${NOMBRE}`;
   const robots = seo.noindex ? 'noindex, nofollow' : 'index, follow';
 
   let salida = html
@@ -92,10 +88,7 @@ function sustituirMeta(html, ruta, seo) {
       /<meta\s+name="description"[\s\S]*?\/>/,
       `<meta name="description" content="${escapar(seo.descripcion)}" />`,
     )
-    .replace(
-      /<meta name="robots"[^>]*\/>/,
-      `<meta name="robots" content="${robots}" />`,
-    )
+    .replace(/<meta name="robots"[^>]*\/>/, `<meta name="robots" content="${robots}" />`)
     .replace(
       /<meta property="og:title"[^>]*\/>/,
       `<meta property="og:title" content="${escapar(tituloCompleto)}" />`,
@@ -133,8 +126,7 @@ for (const [ruta, seo] of Object.entries(seoRutas)) {
   let html = sustituirMeta(plantilla, ruta, seo);
   html = html.replace('<div id="root"></div>', `<div id="root">${cuerpo}</div>`);
 
-  const destino =
-    ruta === '/' ? join(dist, 'index.html') : join(dist, ruta.slice(1), 'index.html');
+  const destino = ruta === '/' ? join(dist, 'index.html') : join(dist, ruta.slice(1), 'index.html');
   mkdirSync(dirname(destino), { recursive: true });
   writeFileSync(destino, html);
   escritas++;

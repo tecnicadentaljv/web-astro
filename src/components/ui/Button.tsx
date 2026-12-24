@@ -12,8 +12,7 @@ const base =
   'active:translate-y-px';
 
 const variantes: Record<Variante, string> = {
-  // #ffffff sobre #be441a = 5.21 (AA)
-  primario: 'bg-acento text-white hover:bg-[#a13a16] hover:text-white',
+  primario: 'bg-acento text-white hover:bg-oscuro hover:text-white',
   // #14294a sobre #ffffff = 14.52 (AAA)
   secundario: 'border border-linea bg-superficie text-tinta hover:bg-panel hover:text-tinta',
   // blanco sobre navy = 14.52 (AAA); el borde da el limite visible

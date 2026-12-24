@@ -20,27 +20,32 @@ export const seoRutas: Record<string, SeoRuta> = {
   '/': {
     titulo: 'Laboratorio de prótesis dentales en Valencia',
     descripcion:
-      'Laboratorio dental en Valencia especializado en prótesis fija, implantes, arcadas y carillas. Trabajamos solo con clínicas y atendemos tu caso en menos de 24 horas.',
+      'Laboratorio dental en Valencia especializado en prótesis fija, implantes, arcadas y carillas. En Abastos, para clínicas con escaneado o modelo físico.',
   },
   '/quienes-somos': {
-    titulo: 'Quiénes somos',
+    titulo: 'El equipo del laboratorio en Abastos, Valencia',
     descripcion:
-      'Un laboratorio dental nuevo en Valencia con más de treinta años de recorrido detrás. Seis personas y un interlocutor directo para tu clínica.',
+      'Dos técnicos de Técnica Dental Badal tomaron el relevo en Abastos, Valencia. Conoce al equipo de Técnica Dental JV y cómo coordinamos cada encargo.',
   },
   '/que-hacemos': {
-    titulo: 'Qué hacemos',
+    titulo: 'Prótesis fija, implantes y estética en Valencia',
     descripcion:
       'Prótesis fija, implantes, arcadas completas, férulas de descarga y carillas. Laboratorio dental en Valencia para clínicas.',
   },
   '/tecnologia': {
-    titulo: 'Tecnología y flujo de trabajo',
+    titulo: 'Diseño dental digital y acabado manual en Valencia',
     descripcion:
       'Escáner de sobremesa, CAD/CAM, impresión 3D y acabado manual de cerámica y férulas. Así trabajamos los casos en Técnica Dental JV.',
   },
   '/contacto': {
-    titulo: 'Contacto',
+    titulo: 'Contacto y horario en Abastos, Valencia',
     descripcion:
       'Contacta con Técnica Dental JV por WhatsApp o teléfono. Laboratorio dental en C. del Palleter 23, 46008 València. Solo trabajamos con clínicas.',
+  },
+  '/como-enviar-un-caso': {
+    titulo: 'Cómo enviar un escaneado o modelo dental a Valencia',
+    descripcion:
+      'Guía para clínicas que envían su primer caso a Técnica Dental JV. Consulta compatibilidad, entrega en Abastos, presupuesto y fecha.',
   },
   '/blog': {
     titulo: 'Blog',
@@ -59,7 +64,8 @@ export const seoRutas: Record<string, SeoRuta> = {
   },
   '/cookies': {
     titulo: 'Política de cookies',
-    descripcion: 'Información sobre cookies y medición de visitas en Técnica Dental JV.',
+    descripcion:
+      'Cómo gestionar las preferencias de Google Maps y el almacenamiento local de Técnica Dental JV.',
   },
 };
 

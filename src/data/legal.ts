@@ -1,3 +1,5 @@
+import { contacto } from './site';
+
 /**
  * Datos para el aviso legal y las políticas de privacidad y cookies.
  *
@@ -11,7 +13,7 @@ export const legal = {
   irus: '1000465661885',
   domicilioFiscal: 'C. del Palleter, 23, BAJO, 46008 València',
   emailContacto: 'tecnicadentaljv@gmail.com',
-  telefono: '699 979 387',
+  telefono: contacto.telefonoVisible,
   titulacion: 'Técnico Superior en Prótesis Dental',
   numeroColegiado: '1593',
   actualizado: 'octubre de 2026',
