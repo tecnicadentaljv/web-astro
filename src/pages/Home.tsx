@@ -28,7 +28,7 @@ export default function Home() {
               Abastos · Valencia
             </Link>
             <h1>
-              Laboratorio de prótesis dental <span>para clínicas de Valencia</span>
+              Laboratorio de prótesis dental <span>para clínicas dentales</span>
             </h1>
             <p className="lead">
               ¿Una corona, una arcada o unas carillas? Consulta precio y plazo con el responsable de
