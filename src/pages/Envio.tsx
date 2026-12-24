@@ -119,8 +119,9 @@ export default function Envio() {
           <Package className="icono-jv" size={52} weight="duotone" aria-hidden />
           <h2>Tengo un modelo físico</h2>
           <p>
-            Si tienes un modelo o una impresión, consulta cuándo traerlo a Abastos. Para una
-            recogida, pregunta por disponibilidad y coste.
+            Puedes traer el modelo o la impresión a Abastos o consultar cómo enviarlo desde tu
+            ciudad. Si necesitas una recogida, dinos tu localidad para confirmar disponibilidad y
+            coste.
           </p>
           <Consultar trabajo={servicio?.titulo} canal="fisico" />
           <p>

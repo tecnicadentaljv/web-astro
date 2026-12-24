@@ -45,7 +45,7 @@ export const seoRutas: Record<string, SeoRuta> = {
   '/como-enviar-un-caso': {
     titulo: 'Cómo enviar un escaneado o modelo dental a Valencia',
     descripcion:
-      'Guía para clínicas que envían su primer caso a Técnica Dental JV. Consulta compatibilidad, entrega en Abastos, presupuesto y fecha.',
+      'Cómo enviar un escaneado o un modelo físico a nuestro laboratorio dental en Valencia. Consulta las opciones de envío desde tu ciudad, el presupuesto y los plazos.',
   },
   '/blog': {
     titulo: 'Blog',

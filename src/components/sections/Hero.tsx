@@ -23,7 +23,7 @@ export default function Hero() {
           className="entrada col-span-12 mt-7 max-w-[48ch] text-lg leading-relaxed text-white/75 md:text-xl lg:col-span-7"
           style={{ animationDelay: '90ms' }}
         >
-          Prótesis fija, implantes y estética para clínicas de Valencia. Sin centralita, sin
+          Prótesis fija, implantes y estética para clínicas dentales. Sin centralita, sin
           intermediarios y sin tener que insistir.
         </p>
 
